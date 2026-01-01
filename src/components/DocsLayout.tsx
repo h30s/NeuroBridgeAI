@@ -2,7 +2,8 @@ import type { ReactNode } from 'react';
 import { NavLink } from 'react-router-dom';
 import { Navbar, NavbarLogo } from './Navbar';
 import { Button } from './ui/Button';
-import { Book, FileText, Server, Code, Menu, X } from 'lucide-react';
+import { Book, Server, Code, Menu, X } from 'lucide-react';
+
 import { useState } from 'react';
 
 interface DocsLayoutProps {
