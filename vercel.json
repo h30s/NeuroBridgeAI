@@ -1,0 +1,14 @@
+{
+    "buildCommand": "npm run build",
+    "outputDirectory": "dist",
+    "installCommand": "npm install",
+    "devCommand": "npm run dev",
+    "framework": "vite",
+    "env": {
+        "VITE_AZURE_OPENAI_ENDPOINT": "",
+        "VITE_AZURE_OPENAI_KEY": "",
+        "VITE_AZURE_OPENAI_DEPLOYMENT": "",
+        "VITE_AZURE_SPEECH_KEY": "",
+        "VITE_AZURE_SPEECH_REGION": ""
+    }
+}

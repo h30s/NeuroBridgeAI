@@ -1,0 +1,404 @@
+:root {
+  /* Microsoft Fluent Design Color Palette */
+  /* Primary - Microsoft Blue */
+  --color-primary: #0078D4;
+  --color-primary-hover: #106EBE;
+  --color-primary-dark: #005A9E;
+  --color-primary-light: #E5F3FF;
+  --color-primary-lighter: #F3F9FD;
+
+  /* Accent Colors */
+  --color-secondary: #00BCF2;
+  --color-secondary-hover: #00ACD9;
+  --color-accent: #00B7C3;
+  --color-accent-hover: #009CA8;
+  --color-success: #107C10;
+  --color-danger: #D13438;
+  --color-warning: #FFB900;
+
+  /* Premium Gradient Palette - Blue to Purple */
+  --gradient-primary: linear-gradient(135deg, #0078D4 0%, #8B5CF6 100%);
+  --gradient-primary-hover: linear-gradient(135deg, #106EBE 0%, #7C3AED 100%);
+  --gradient-soft: linear-gradient(135deg, rgba(0, 120, 212, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+  --gradient-glow: radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.15) 0%, transparent 70%);
+
+  /* Gradient Color Stops */
+  --color-gradient-blue: #0078D4;
+  --color-gradient-purple: #8B5CF6;
+  --color-gradient-blue-light: #50A8E8;
+  --color-gradient-purple-light: #A78BFA;
+
+  /* Surface & Background - Light Theme */
+  --color-bg: #F3F3F3;
+  --color-bg-alt: #FAFAFA;
+  --color-surface: #FFFFFF;
+  --color-surface-secondary: #F5F5F5;
+  --color-border: #E1E1E1;
+  --color-border-light: #EDEBE9;
+
+  /* Text Colors */
+  --color-text-primary: #323130;
+  --color-text-secondary: #605E5C;
+  --color-text-tertiary: #8A8886;
+  --color-text-inverse: #FFFFFF;
+  --color-text-disabled: #A19F9D;
+
+  /* Focus & Interaction */
+  --color-focus: #0078D4;
+  --color-focus-ring: rgba(0, 120, 212, 0.4);
+  --color-hover-overlay: rgba(0, 0, 0, 0.05);
+  --color-press-overlay: rgba(0, 0, 0, 0.1);
+
+  /* Acrylic Materials - Enhanced */
+  --acrylic-light: rgba(255, 255, 255, 0.7);
+  --acrylic-medium: rgba(255, 255, 255, 0.9);
+  --acrylic-strong: rgba(255, 255, 255, 0.95);
+  --backdrop-blur: blur(40px);
+  --backdrop-blur-light: blur(20px);
+
+  /* Typography - Microsoft Design Language */
+  --font-family: 'Segoe UI Variable', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-family-display: 'Segoe UI Variable Display', 'Segoe UI', sans-serif;
+
+  --font-size-xs: 0.75rem;
+  /* 12px */
+  --font-size-sm: 0.875rem;
+  /* 14px */
+  --font-size-base: 1rem;
+  /* 16px */
+  --font-size-lg: 1.125rem;
+  /* 18px */
+  --font-size-xl: 1.25rem;
+  /* 20px */
+  --font-size-2xl: 1.5rem;
+  /* 24px */
+  --font-size-3xl: 2rem;
+  /* 32px */
+  --font-size-4xl: 2.5rem;
+  /* 40px */
+  --font-size-5xl: 3rem;
+  /* 48px */
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Spacing - 4px base unit */
+  --spacing-xs: 0.25rem;
+  /* 4px */
+  --spacing-sm: 0.5rem;
+  /* 8px */
+  --spacing-md: 1rem;
+  /* 16px */
+  --spacing-lg: 1.5rem;
+  /* 24px */
+  --spacing-xl: 2rem;
+  /* 32px */
+  --spacing-2xl: 3rem;
+  /* 48px */
+  --spacing-3xl: 4rem;
+  /* 64px */
+
+  /* Touch Targets (WCAG AAA) */
+  --touch-target-min: 44px;
+
+  /* Border Radius - Fluent Design */
+  --radius-sm: 0.25rem;
+  /* 4px */
+  --radius-md: 0.5rem;
+  /* 8px */
+  --radius-lg: 0.75rem;
+  /* 12px */
+  --radius-xl: 1rem;
+  /* 16px */
+
+  /* Elevation System (5 levels) - Softer for premium look */
+  --elevation-0: none;
+  --elevation-1: 0 2px 8px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --elevation-2: 0 4px 16px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.08);
+  --elevation-3: 0 8px 24px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.1);
+  --elevation-4: 0 16px 32px rgba(0, 0, 0, 0.14), 0 8px 16px rgba(0, 0, 0, 0.12);
+
+  /* Legacy shadow variables for compatibility */
+  --shadow-sm: var(--elevation-1);
+  --shadow-md: var(--elevation-2);
+  --shadow-lg: var(--elevation-3);
+  --shadow-xl: var(--elevation-4);
+
+  /* Transitions - Fluent Motion */
+  --transition-fast: 100ms cubic-bezier(0.33, 0, 0.67, 1);
+  --transition-normal: 200ms cubic-bezier(0.33, 0, 0.67, 1);
+  --transition-slow: 300ms cubic-bezier(0.33, 0, 0.67, 1);
+  --transition-reveal: 367ms cubic-bezier(0.1, 0.9, 0.2, 1);
+}
+
+/* High Contrast Mode Override */
+@media (prefers-contrast: high) {
+  :root {
+    --color-primary: #0000FF;
+    --color-border: #000000;
+    --color-text-primary: #000000;
+    --color-bg: #FFFFFF;
+  }
+}
+
+/* Dark Mode Support - Microsoft Theme */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #1E1E1E;
+    --color-bg-alt: #252525;
+    --color-surface: #2D2D2D;
+    --color-surface-secondary: #3A3A3A;
+    --color-border: #3F3F3F;
+    --color-border-light: #484848;
+
+    --color-text-primary: #FFFFFF;
+    --color-text-secondary: #E1E1E1;
+    --color-text-tertiary: #C8C8C8;
+    --color-text-disabled: #6D6D6D;
+
+    --acrylic-light: rgba(45, 45, 45, 0.7);
+    --acrylic-medium: rgba(45, 45, 45, 0.9);
+    --acrylic-strong: rgba(45, 45, 45, 0.95);
+  }
+}
+
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+  color: var(--color-text-primary);
+  background: var(--color-bg);
+}
+
+/* Focus Styles (WCAG 2.1 AAA) */
+*:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--color-focus-ring);
+}
+
+/* Skip to Content Link */
+.skip-to-content {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+  padding: var(--spacing-md);
+  text-decoration: none;
+  z-index: 100;
+}
+
+.skip-to-content:focus {
+  top: 0;
+}
+
+/* Button Reset */
+button {
+  font-family: inherit;
+  font-size: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Utility Classes */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: var(--spacing-md);
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.gap-sm {
+  gap: var(--spacing-sm);
+}
+
+.gap-md {
+  gap: var(--spacing-md);
+}
+
+.gap-lg {
+  gap: var(--spacing-lg);
+}
+
+/* Loading Spinner */
+.spinner {
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Alert Components */
+.alert {
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  margin: var(--spacing-sm) 0;
+}
+
+.alert-info {
+  background: rgba(59, 130, 246, 0.1);
+  border-left: 4px solid #3B82F6;
+  color: var(--color-text-primary);
+}
+
+.alert-warning {
+  background: rgba(245, 158, 11, 0.1);
+  border-left: 4px solid var(--color-accent);
+  color: var(--color-text-primary);
+}
+
+.alert-success {
+  background: rgba(16, 185, 129, 0.1);
+  border-left: 4px solid var(--color-secondary);
+  color: var(--color-text-primary);
+}
+
+.alert-danger {
+  background: rgba(239, 68, 68, 0.1);
+  border-left: 4px solid var(--color-danger);
+  color: var(--color-text-primary);
+}
+
+/* Gradient Utilities */
+.gradient-text {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.gradient-bg {
+  background: var(--gradient-primary);
+}
+
+.gradient-bg-soft {
+  background: var(--gradient-soft);
+}
+
+/* Background Pattern Utility */
+.bg-pattern {
+  position: relative;
+}
+
+.bg-pattern::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 49px, rgba(0, 120, 212, 0.03) 49px, rgba(0, 120, 212, 0.03) 50px),
+    repeating-linear-gradient(90deg, transparent, transparent 49px, rgba(139, 92, 246, 0.03) 49px, rgba(139, 92, 246, 0.03) 50px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* --- Premium UI Utilities --- */
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all var(--transition-normal);
+}
+
+.glass-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.gradient-border-bottom {
+  position: relative;
+}
+
+.gradient-border-bottom::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+}
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+}
