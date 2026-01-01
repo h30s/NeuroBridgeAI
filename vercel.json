@@ -10,5 +10,11 @@
         "VITE_AZURE_OPENAI_DEPLOYMENT": "",
         "VITE_AZURE_SPEECH_KEY": "",
         "VITE_AZURE_SPEECH_REGION": ""
-    }
+    },
+    "rewrites": [
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
 }
